@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "499430802870",
+    "project_id": "mental-health-tracker-953f3",
+    "storage_bucket": "mental-health-tracker-953f3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:499430802870:android:ab8d49730092953e336d17",
+        "android_client_info": {
+          "package_name": "com.irshad.mental_health.mental_health_tracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "499430802870-svtc4q1plgh89ni4nvcpu112arujf46s.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.irshad.mental_health.mental_health_tracker",
+            "certificate_hash": "cbb5a914b3fb3e5370c90bd0ebd78bdfc22e75a1"
+          }
+        },
+        {
+          "client_id": "499430802870-vamqg65s9n29h9q57lg2n0ab478hmsdm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.irshad.mental_health.mental_health_tracker",
+            "certificate_hash": "cbb5a914b3fb3e6e8f0a8ad0ebd78bdf5370c90b"
+          }
+        },
+        {
+          "client_id": "499430802870-57c0gk9c9n47qht063vka3ioainl77j8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKdYqshOANdvTxiWC7m7E0-TDEoDtp794"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "499430802870-57c0gk9c9n47qht063vka3ioainl77j8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
