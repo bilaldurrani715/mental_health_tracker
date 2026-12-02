@@ -14,6 +14,14 @@
       },
       "oauth_client": [
         {
+          "client_id": "499430802870-hu6bj52np396q32uu0pqu6g1o7as3djv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.irshad.mental_health.mental_health_tracker",
+            "certificate_hash": "4434a179e5f955cf67f6d2ec5805597b9aa7bb1d"
+          }
+        },
+        {
           "client_id": "499430802870-svtc4q1plgh89ni4nvcpu112arujf46s.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
